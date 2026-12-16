@@ -7,7 +7,7 @@ Language support for **WACUP / Winamp Advanced Title Formatting** (ATF, a.k.a. *
 [%artist% ▸ ]$if2(%title%,$filepart(%filename%))
 ```
 
-**Try formats live in the [ATF playground](https://ghostpiratebob.me/atf-syntax/)**: type a format and see it render for sample tracks or your own playlist, with the same checking as this extension. Every function, field, rule and setting is on the [extension docs page](https://ghostpiratebob.me/atf-syntax/extension/).
+**Try formats live in the [ATF playground](https://ghostpiratebob.github.io/atf-syntax/)**: type a format and see it render for sample tracks or your own playlist, with the same checking as this extension. Every function, field, rule and setting is on the [extension docs page](https://ghostpiratebob.github.io/atf-syntax/extension/).
 
 ![A WACUP playlist with titles like Foals ▸ MN/B ▹ My Number, built by an ATF format](https://github.com/GhostPirateBob/atf-syntax/raw/HEAD/images/screenshot2.png)
 
@@ -96,7 +96,7 @@ To use the language for files with other names:
 
 ## Known limitations
 
-- The linter checks structure, not output. It doesn't evaluate formats, so it can't catch logic errors like a wrong `$left` length. To see what a format outputs, try it in the [playground](https://ghostpiratebob.me/atf-syntax/).
+- The linter checks structure, not output. It doesn't evaluate formats, so it can't catch logic errors like a wrong `$left` length. To see what a format outputs, try it in the [playground](https://ghostpiratebob.github.io/atf-syntax/).
 - The `%length%` unit depends on where the format is used (`m:ss` in the WACUP playlist, milliseconds in Winamp 5 and WACUP's taskbar text).
 - Hovers and argument rules were checked by running formats through the real engines: WACUP 1.99.43.23234 and 1.99.57.25464, and Winamp 5.666 and 5.9.2. The exceptions are `$rating` and `$bitdepth`, which need a running WACUP, so theirs come from reading its code. The build where a change first appeared (such as 1.99.55.25130 for `$cut` with a negative n) comes from WACUP's changelog and its developer.
 

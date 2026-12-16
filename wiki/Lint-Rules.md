@@ -1,6 +1,6 @@
 <!-- Generated from RULES in src/lint.ts by scripts/wiki-lint-rules.js. Edit the rules there, not this page. -->
 
-The extension has 20 lint rules. Change a rule's severity, or turn it off, with the `atf.lint.rules` setting, e.g. `{ "unknown-field": "off" }`. Each rule also has an anchor on the [docs page](https://ghostpiratebob.me/atf-syntax/extension/#rules).
+The extension has 20 lint rules. Change a rule's severity, or turn it off, with the `atf.lint.rules` setting, e.g. `{ "unknown-field": "off" }`. Each rule also has an anchor on the [docs page](https://ghostpiratebob.github.io/atf-syntax/extension/#rules).
 
 | Rule | Default | What it catches |
 |---|---|---|
