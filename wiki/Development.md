@@ -9,7 +9,7 @@ code --install-extension atf-syntax-<version>.vsix
 
 ## Web playground
 
-The [playground](https://ghostpiratebob.me/atf-syntax/) and the [extension docs page](https://ghostpiratebob.me/atf-syntax/extension/) live in `web/` (Vue and Vite). They use the extension's own parser, linter, formatter and catalogue from `src/`, so they can't drift from it. `web/` has its own `package.json`, so install it separately:
+The [playground](https://ghostpiratebob.github.io/atf-syntax/) and the [extension docs page](https://ghostpiratebob.github.io/atf-syntax/extension/) live in `web/` (Vue and Vite). They use the extension's own parser, linter, formatter and catalogue from `src/`, so they can't drift from it. `web/` has its own `package.json`, so install it separately:
 
 ```sh
 cd web && npm install && cd ..
