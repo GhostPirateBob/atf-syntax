@@ -15,20 +15,14 @@
   @media (prefers-color-scheme: light) { html:not([data-theme='dark']) { background: #efefef; color-scheme: light; } }
 </style>
 <!-- The web fonts the first screen uses, fetched with the page rather than after the CSS, so they
-     are in before the first layout and never swap in later (see src/fonts.css). -->
-<!-- <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/exo/files/exo-latin-wght-normal.woff2">
+     are in before the first layout and never swap in later (see src/fonts.css; src/main.ts waits for them). -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/exo/files/exo-latin-wght-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/iosevka-charon-mono/files/iosevka-charon-mono-latin-400-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/iosevka-charon-mono/files/iosevka-charon-mono-latin-400-italic.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/iosevka-charon-mono/files/iosevka-charon-mono-latin-700-normal.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/roboto-condensed/files/roboto-condensed-latin-wght-normal.woff2"> -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/roboto-condensed/files/roboto-condensed-latin-wght-normal.woff2">
 <!-- The ▸ ▹ in the default format: without it the editor re-wraps when it arrives (a layout shift on phones). -->
-<!-- <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/iosevka-charon-mono/files/iosevka-charon-mono-symbols-400-normal.woff2"> -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/exo@5.3.1/index.css" integrity="sha256-gH7+I/z8mBw+rkLwBYQWvp5vU0bINT8/MF9pwG4qoI4=" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka-charon-mono@5.3.1/latin-400.css" integrity="sha256-t+XuND3YNMbo/aPToaeT63qKJBgQcYgcgCSEaoK4LRU=" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka-charon-mono@5.3.1/latin-400-italic.css" integrity="sha256-TEPv+mX8jcaRxMqMgeS2423rURzUAhswsxNB5nLStgE=" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka-charon-mono@5.3.1/latin-700.css" integrity="sha256-c8lN2VXmpo27v4fEkIwYfLAbBw/4pi2Bme5eBbpzsSQ=" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/roboto-condensed@5.3.1/index.css" integrity="sha256-yb8BTI7eDvxUpEAHD9pyYQi2KCwakX9kEMCH6O84+fA=" crossorigin="anonymous">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka-charon-mono@5.3.1/symbols-400.css" integrity="sha256-HnMya+/m1La7DE71XIg8yI6qWo8Da6YTWRuFYB/nuNk=" crossorigin="anonymous">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/iosevka-charon-mono/files/iosevka-charon-mono-symbols-400-normal.woff2">
 <link rel="icon" type="image/png" href="./favicon.png">
 <!-- Browsers that take SVG icons prefer this one: the dark- or light-theme .atf icon to match the browser. -->
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
@@ -48,17 +42,8 @@
     }
   })()
 </script>
-<!-- Analytics, outside the GDPR area only: see public/third-party.js. -->
-<!-- <script async vite-ignore src="./third-party.js"></script> -->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TWHQ9H3BBQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TWHQ9H3BBQ');
-</script>
+<!-- Analytics, once the page is idle: see public/third-party.js. -->
+<script async vite-ignore src="./third-party.js"></script>
 <title>ATF Playground</title>
 </head>
 <body>

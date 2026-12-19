@@ -2,6 +2,16 @@
 
 Changes to the [ATF playground](https://ghostpiratebob.github.io/atf-syntax/). The extension has its own changelog: [../CHANGELOG.md](../CHANGELOG.md). The playground was first released with extension 0.5.0.
 
+## 0.7.1 — 2026-12-19
+
+### Faster
+
+- **The page waits for its fonts before it first draws** (half a second at most, then it goes ahead without them). It used to lay everything out in fallback fonts first, and on Windows opening Segoe UI alone took 60–80 ms for each weight. With the processor slowed 4×, the first paint comes at about **1.4 s instead of 2.8 s**, and the longest layout takes 0.5 s instead of 1.8 s (measured in Chrome on one Windows 10 laptop).
+
+### Moved
+
+- The playground is now at [ghostpiratebob.github.io/atf-syntax](https://ghostpiratebob.github.io/atf-syntax/). The old domain no longer works.
+
 ## 0.7.0 — 2026-11-14
 
 ### A new tag reader

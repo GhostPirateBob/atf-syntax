@@ -2,6 +2,10 @@
 
 Changes to the extension. The web playground has its own changelog: [web/CHANGELOG.md](web/CHANGELOG.md).
 
+## 0.5.2 — 2026-12-19
+
+- The homepage, playground and extension docs links now go to [ghostpiratebob.github.io/atf-syntax](https://ghostpiratebob.github.io/atf-syntax/). The old domain no longer works. Nothing else in the extension changed.
+
 ## 0.5.1 — 2026-11-14
 
 - The `%trackartist%` hover says where it comes from: in WACUP only CD audio (`in_cdda`) and portable devices (`ml_pmp`) provide it, so it is empty for tagged files (checked against every plugin in a WACUP 1.99.57 install).
